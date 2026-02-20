@@ -1,0 +1,1 @@
+Senior Engineer, moving to Rust. Expertise: FinTech, High-load, Math background
